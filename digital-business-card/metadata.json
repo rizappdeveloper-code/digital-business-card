@@ -1,0 +1,6 @@
+{
+  "name": "Digital Business Card",
+  "description": "A sleek, customizable Linktree-style bio page with interactive contact modal, social links, theme switcher, and step-by-step deployment guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
